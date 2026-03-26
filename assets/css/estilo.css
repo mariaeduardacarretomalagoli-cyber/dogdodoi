@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+ 
+ 
+body {
+     font-family: "Roboto", sans-serif;
+     
+}
+ 
+.header{
+    background-color: #ebf8fd;
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+ 
+.header2{
+    margin-left:600px;
+}
+.logo{
+    margin-right: 1000px;
+}
+ 
+a {
+    color: black;
+    text-decoration: none;
+    margin-right: 15px;
+   
+}
+/* . - Classe */
+.avaliacao {
+    color: white;
+    background-color: #EA1C81;
+    border-radius: 15px ;
+    padding-right: 15px;
+    padding-left: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+h1{
+    margin-bottom: 20px;
+}
+.banner {
+    background-color: e1e5f7;
+    text-align: center;
+    padding-top: 50px;
+    height: 400px;
+    background-image: url("../img/banner.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.especialistas{
+    margin-bottom: 15px;
+    color: #EA1C81;
+}
+.osmelhores {
+    margin-bottom: 20px;
+    color: #424E66;
+}
+ 
+.olasomos{
+   margin-bottom: 10px;
+   text-align: center;
+   color: #424E66;
+   font-size: 18px;
+}
+ 
+.oferecemos{
+    text-align: center;
+    color: #424E66;
+    font-size: 18px;
+}
+.teste1{
+    display: inline-block;
+    margin-bottom: 10px;
+    height: 270px;
+}
+.teste2{
+    display: inline-block;
+}
+ 
+.bemvindo{
+    text-align: left;
+    color: #EA1C81;
+    margin-top: 80px ;
+    margin-left: 10%;
+   
+}
+.info {
+    margin-top: 10px;
+    color: #424E66;
+    margin-left: 50px;
+ 
+}
+ 
+.info1{
+    margin-left: 100px;
+    color:#424E66 ;
+   
+   
+}
+ 
+.av{
+    font-size: 22px;
+    text-align: center;
+    color: #424E66;
+    margin-top: 25px;
+}
+.cn {
+    text-align: center;
+    margin-top: 10px;
+    color: #424E66;
+}
+.beneficios{
+    background-color: #F2F5FF;
+    display: inline-block;
+    width: 100%;
+    height: 300px;
+}
+.escrita{
+    text-align: center;
+    color:#EA1C81 ;
+    margin-top:20px ;
+}
+.ofere{
+    text-align: center;
+    color:#424E66 ;
+}
+.medico{
+    color: #EA1C81;
+    margin-left: 100px;
+    display: inline-block;
+ 
+}
+.consulta{
+    color: #EA1C81;
+   margin-left: 26%;
+    display: inline-block;
+}
+.suporte{
+    color: #EA1C81;
+    display: inline-block;
+    margin-left: 20%;
+}
+.descricao{
+    text-align: center;
+}
+.marcar-avaliacao {
+    text-align: center;
+    background-image: url(../img/cachorro.png);
+    background-repeat: no-repeat;
+    height: 350px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+ 
+.botao-enviar {
+    background-color: rgb(125, 61, 255);
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+ 
+input {
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+}
+ 
+.footer {
+    background-color: #e1e5f7;
+    text-align: center;
+}
